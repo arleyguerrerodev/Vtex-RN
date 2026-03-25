@@ -3,6 +3,9 @@
     "name": "Vtex-RN",
     "slug": "Vtex-RN",
     "version": "1.0.0",
+    "extra": {
+      "VTEX_IO_BASE_URL": "https://{workspace}--{account}.myvtex.com"
+    },
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "vtexrn",
